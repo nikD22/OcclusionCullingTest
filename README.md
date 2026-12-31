@@ -10,15 +10,11 @@ Demonstracija: Occlusion culling se lahko med delovanjem vklopi in izklopi, v si
 
 [Video](docs/occlusionCulling.mp4) 
 
----
-
 ## Utemeljitev izbire
 
 Temo sem izbral saj se mi optimizacije igre zdijo zanimive.
 
 Occlusion culling je primer optimiacije, ki ni primerna za vsako igro, saj povzroča dodatno delo za CPU ki mora preverjati kateri objekti so popolnoma zakriti. Zaradi tega je koristno imeti nekakšno merilo, s katerim lahko ugotovimo, če nam Occlusion culling sploh pomaga.
-
----
 
 ## Demonstracija
 
